@@ -1,0 +1,1 @@
+{"name":"Local: Maximise_the_sum","url":"/home/sammy/Codes/C++/compi/Maximise_the_sum.cpp","tests":[{"id":1731588405288,"input":"1\n4\n1 -3 2 -3","output":"9"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/sammy/Codes/C++/compi/Maximise_the_sum.cpp","group":"local","local":true}

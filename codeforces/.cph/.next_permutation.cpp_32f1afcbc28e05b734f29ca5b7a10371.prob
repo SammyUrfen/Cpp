@@ -1,0 +1,1 @@
+{"name":"Local: next_permutation","url":"/home/sammy/Codes/C++/codeforces/next_permutation.cpp","tests":[{"id":1729270517338,"input":"2\n3\nacb\n3\ncba","output":"bac\nERROR"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/sammy/Codes/C++/codeforces/next_permutation.cpp","group":"local","local":true}

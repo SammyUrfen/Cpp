@@ -1,0 +1,1 @@
+{"name":"Local: prev_permutation","url":"/home/sammy/Codes/C++/codeforces/prev_permutation.cpp","tests":[{"id":1729272382348,"input":"1\n4\n4321","output":"4312"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/sammy/Codes/C++/codeforces/prev_permutation.cpp","group":"local","local":true}

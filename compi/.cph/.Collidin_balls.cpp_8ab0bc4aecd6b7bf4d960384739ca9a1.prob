@@ -1,0 +1,1 @@
+{"name":"Local: Collidin_balls","url":"/home/sammy/Codes/C++/compi/Collidin_balls.cpp","tests":[{"id":1731587860508,"input":"1 1\n1 2\n2 1","output":"1"},{"id":1731587876286,"input":"1 2\n1 2\n2 1\n1 2","output":"1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/sammy/Codes/C++/compi/Collidin_balls.cpp","group":"local","local":true}
